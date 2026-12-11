@@ -25,11 +25,12 @@ print("Imaginary part:", x.imag)
 ```
 
 ## Output
+```
 Enter the real part: 3
 Enter the imaginary part: 5
 Complex number: (3+5j)
 Real part: 3.0
 Imaginary part: 5.0
-
+```
 
 ## Result
