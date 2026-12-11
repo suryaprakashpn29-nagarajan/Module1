@@ -15,7 +15,9 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
+```
 Enter a string: Neil Armstrong
 Neil Armstrong
+```
 
 ## Result
